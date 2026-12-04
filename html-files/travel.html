@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7f2">
+  <meta name="description" content="Travel highlights and photo journals from Rowan Salverda.">
+  <title>Travel Journal | Rowan Salverda</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css-files/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="../css-files/travel.css">
+
+  <script src="../js-files/main.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="../js-files/travel.js" defer></script>
+</head>
+
+<body class="theme-home travel-page" id="top">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+
+      <a class="brand" href="../index.html" aria-label="Rowan Salverda - Home">
+        <img src="../media/rs-logo.png" alt="Rowan Salverda RS logo">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="primary-nav">
+
+        <div class="nav-item has-submenu">
+          <div class="nav-entry">
+            <a href="../index.html">About Me</a>
+            <button class="submenu-toggle" type="button" aria-label="Show About Me sections" aria-expanded="false">⌄</button>
+          </div>
+          <div class="submenu">
+            <a href="../index.html#travel">Travel</a>
+            <a href="../index.html#hobbies">Hobbies</a>
+            <a href="../index.html#toby">My Dog (Toby)</a>
+            <a href="../index.html#work">Work Experience</a>
+            <a href="../index.html#education">Education</a>
+          </div>
+        </div>
+
+        <div class="nav-item has-submenu">
+          <div class="nav-entry">
+            <a href="palette.html">Palette Studio</a>
+            <button class="submenu-toggle" type="button" aria-label="Show Palette Studio sections" aria-expanded="false">⌄</button>
+          </div>
+          <div class="submenu">
+            <a href="palette.html#pottery">Pottery</a>
+            <a href="palette.html#workshops">Art Workshops</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="tobys-tales.html">Toby's Tales</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="web-design.html">Web Design</a>
+        </div>
+
+        <div class="nav-item has-submenu">
+          <div class="nav-entry">
+            <a href="actuel.html">Actuel</a>
+            <button class="submenu-toggle" type="button" aria-label="Show Actuel sections" aria-expanded="false">⌄</button>
+          </div>
+          <div class="submenu">
+            <a href="actuel.html#tutoring">Tutoring</a>
+            <a href="actuel.html#translation">Translation</a>
+          </div>
+        </div>
+
+        <a class="nav-contact" href="../index.html#contact">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- TRAVEL INTRODUCTION -->
+    <section class="travel-intro shell" aria-labelledby="travel-title">
+      <div class="travel-intro-copy">
+        <span class="eyebrow">MY TRAVEL JOURNAL</span>
+        <h1 id="travel-title">A world of <em>memories.</em></h1>
+
+        <p class="travel-lead">
+          The places I've been, the people I've met, and the stories I've collected along the way.
+        </p>
+
+        <p>
+          Travel has always been an important part of my life. I love visiting friends and family,
+          experiencing different cultures, exploring unfamiliar places, and making memories with
+          the people I care about. Some of my favourite moments are the unexpected ones—the funny
+          mishaps, spontaneous detours, and little discoveries that make every trip unique.
+        </p>
+
+        <p>
+          This is where I'll share highlights from my adventures, with stories and photos to
+          look back on as I keep exploring.
+        </p>
+
+        <a class="btn btn-primary" href="#world-map-section">Explore the map ↓</a>
+      </div>
+
+      <div class="travel-intro-photo">
+        <img src="../media/travel-morocco-2026.jpg" alt="Travel memory from Morocco">
+        <span>Stories worth remembering ✳</span>
+      </div>
+    </section>
+
+    <!-- SIDEBAR & MAIN CONTENT -->
+    <div class="travel-layout shell">
+
+      <aside class="travel-sidebar" aria-label="Travel journal sections">
+        <p class="sidebar-kicker">EXPLORE THE JOURNAL</p>
+        <a href="#world-map-section">World map</a>
+
+        <p class="sidebar-kicker sidebar-subtitle">ADVENTURES</p>
+        <a href="#morocco-netherlands-2026">Morocco & Netherlands <small>2026</small></a>
+        <a href="#england-wales-2026">England & Wales <small>2026</small></a>
+        <a href="#netherlands-croatia-2025">Netherlands & Croatia <small>2025</small></a>
+        <a href="#western-canada-2025">Western Canada <small>2025</small></a>
+        <a href="#eastern-canada-us-2024">Eastern Canada & US <small>2024</small></a>
+
+        <a class="sidebar-back" href="../index.html#travel">← Back to About Me</a>
+      </aside>
+
+      <div class="travel-content">
+
+        <!-- INTERACTIVE WORLD MAP -->
+        <section class="map-section" id="world-map-section" aria-labelledby="map-title">
+          <span class="eyebrow">PLACES I'VE BEEN</span>
+          <h2 id="map-title">My travels <em>around the world.</em></h2>
+
+          <p>
+            Explore the highlighted countries. Hover or click to see their names,
+            and jump directly to a travel story where one is available.
+          </p>
+
+          <div id="travel-map" role="region" aria-label="Interactive map of countries I've visited"></div>
+
+          <p class="map-caption">
+            <span class="map-dot"></span>
+            Places visited · Select a country to see its stories
+          </p>
+
+          <div class="map-fallback" id="map-fallback" hidden>
+            Map data couldn't load. You can still use the adventure links in the side menu.
+          </div>
+        </section>
+
+        <!-- TRAVEL STORIES -->
+        <section class="journal-section" aria-labelledby="journal-title">
+          <span class="eyebrow">THE STORIES</span>
+          <h2 id="journal-title">Travel <em>highlights.</em></h2>
+
+          <p class="journal-intro">
+            Read a little about each adventure, expand the full story,
+            or open the photo book to flip through the memories.
+          </p>
+
+          <!-- MOROCCO & NETHERLANDS 2026 -->
+          <article class="adventure" id="morocco-netherlands-2026" data-book="morocco-netherlands-2026">
+            <div class="adventure-heading">
+              <span class="eyebrow">AFRICA & EUROPE</span>
+              <h3>Morocco & the Netherlands</h3>
+              <p class="adventure-date">September – October 2026</p>
+            </div>
+
+            <button class="adventure-cover" type="button" data-open-book="morocco-netherlands-2026" aria-label="Open Morocco and Netherlands photo book">
+              <img src="../media/travel-morocco2-2026.jpg" alt="Travel photograph from Morocco">
+              <span class="photo-cue">▣ View photo book <span aria-hidden="true">↗</span></span>
+            </button>
+
+            <p>
+              From family reunions and Dutch traditions to the colourful streets of Morocco,
+              desert sunsets, and a few unforgettable travel mishaps, this trip had a little
+              bit of everything.
+            </p>
+
+            <div class="story-extra" id="story-morocco-netherlands-2026" hidden>
+              <p>
+                Our journey took us through familiar places in the Netherlands and onward
+                to Morocco, where every stop seemed to offer something different.
+                We spent time with family, explored busy medinas, tried new dishes,
+                and travelled through landscapes ranging from mountain valleys
+                to the dunes of Merzouga.
+              </p>
+              <p>
+                Not everything went smoothly—there were travel delays, a few uncomfortable
+                journeys, and some unexpected challenges—but those moments became part of
+                the story too. Between the mishaps were beautiful views, memorable meals,
+                and plenty of moments worth keeping.
+              </p>
+            </div>
+
+            <button class="story-toggle" type="button" aria-expanded="false" aria-controls="story-morocco-netherlands-2026">
+              Read more ↓
+            </button>
+          </article>
+
+          <!-- ENGLAND & WALES 2026 -->
+          <article class="adventure" id="england-wales-2026" data-book="england-wales-2026">
+            <div class="adventure-heading">
+              <span class="eyebrow">EUROPE</span>
+              <h3>England & Wales</h3>
+              <p class="adventure-date">February 2026</p>
+            </div>
+
+            <button class="adventure-cover" type="button" data-open-book="england-wales-2026" aria-label="Open England and Wales photo book">
+              <img src="../media/travel-bath-2026.jpg" alt="Travel photograph from England and Wales">
+              <span class="photo-cue">▣ View photo book <span aria-hidden="true">↗</span></span>
+            </button>
+
+            <p>
+              A journey of visiting friends, exploring new places, making memories,
+              and sharing moments to remember. Sometimes the people you see are
+              just as important as the places you visit.
+            </p>
+
+            <div class="story-extra" id="story-england-wales-2026" hidden>
+              <p>
+                England and Wales offered the perfect opportunity to reconnect with friends
+                and enjoy time together while discovering new surroundings. It was a trip
+                full of shared experiences, familiar conversations, and places to explore.
+              </p>
+              <p>
+                Whether wandering through a new town or simply spending time with people
+                I care about, it's those memories that make a trip special.
+              </p>
+              <p>
+                More coming soon.
+              </p>
+            </div>
+
+            <button class="story-toggle" type="button" aria-expanded="false" aria-controls="story-england-wales-2026">
+              Read more ↓
+            </button>
+          </article>
+
+          <!-- NETHERLANDS & CROATIA 2025 -->
+          <article class="adventure" id="netherlands-croatia-2025" data-book="netherlands-croatia-2025">
+            <div class="adventure-heading">
+              <span class="eyebrow">EUROPE</span>
+              <h3>Netherlands & Croatia</h3>
+              <p class="adventure-date">May – June 2025</p>
+            </div>
+
+            <button class="adventure-cover" type="button" data-open-book="netherlands-croatia-2025" aria-label="Open Netherlands and Croatia photo book">
+              <img src="../media/travel-croatia-2025.png" alt="Travel photograph from Croatia">
+              <span class="photo-cue">▣ View photo book <span aria-hidden="true">↗</span></span>
+            </button>
+
+            <p>
+              Another chapter in my travel diary, with beautiful destinations,
+              time spent exploring, and favourite moments to look back on—including
+              the natural beauty of Croatia.
+            </p>
+
+            <div class="story-extra" id="story-netherlands-croatia-2025" hidden>
+              <p>
+                This adventure brought together time in the Netherlands and the
+                opportunity to explore Croatia. From city streets to beautiful natural
+                scenery, the trip offered a mix of familiar experiences and new discoveries.
+              </p>
+              <p>
+                More coming soon.
+              </p>
+            </div>
+
+            <button class="story-toggle" type="button" aria-expanded="false" aria-controls="story-netherlands-croatia-2025">
+              Read more ↓
+            </button>
+          </article>
+
+          <!-- WESTERN CANADA 2025 -->
+          <article class="adventure" id="western-canada-2025" data-book="western-canada-2025">
+            <div class="adventure-heading">
+              <span class="eyebrow">NORTH AMERICA</span>
+              <h3>Western Canada</h3>
+              <p class="adventure-date">2025</p>
+            </div>
+
+            <button class="adventure-cover" type="button" data-open-book="western-canada-2025" aria-label="Open Western Canada photo book">
+              <img src="../media/whalewatching.jpg" alt="Travel photograph from Western Canada">
+              <span class="photo-cue">▣ View photo book <span aria-hidden="true">↗</span></span>
+            </button>
+
+            <p>
+              When a friend from the Netherlands came to visit, we set off to explore Western Canada together.
+              We started in Victoria, BC, before heading to the Okanagan and travelling
+              through the Canadian Rockies. We ended our adventure in Vancouver with a
+              whale-watching trip—a memorable finish to our time together.
+            </p>
+
+            <div class="story-extra" id="story-western-canada-2025" hidden>
+              <p>
+                It was a chance to show my friend some of the places I love and discover more of Western
+                Canada together. From time in Victoria to the Okanagan's landscapes and our journey
+                through the Rockies, we made plenty of memories along the way.
+              </p>
+              <p>
+                Our final stop was Vancouver, where we went whale watching before wrapping up the trip.
+                The best part was getting to share the experience with a friend visiting from home in the Netherlands.
+              </p>
+              <p>
+                More details coming soon.
+              </p>
+            </div>
+
+            <button class="story-toggle" type="button" aria-expanded="false" aria-controls="story-western-canada-2025">
+              Read more ↓
+            </button>
+          </article>
+
+          <!-- EASTERN CANADA & UNITED STATES 2024 -->
+          <article class="adventure" id="eastern-canada-us-2024" data-book="eastern-canada-us-2024">
+            <div class="adventure-heading">
+              <span class="eyebrow">NORTH AMERICA</span>
+              <h3>Eastern Canada &amp; United States</h3>
+              <p class="adventure-date">2024</p>
+            </div>
+
+            <button class="adventure-cover" type="button" data-open-book="eastern-canada-us-2024" aria-label="Open Eastern Canada and United States photo book">
+              <img src="../media/newyork.jpg" alt="Travel photograph from Eastern Canada and the United States">
+              <span class="photo-cue">▣ View photo book <span aria-hidden="true">↗</span></span>
+            </button>
+
+            <p>
+              In 2024, I spent time living in Montréal and exploring more of Eastern Canada and the
+              northeastern United States. Along the way, I visited Ottawa and New York City—and had
+              the unforgettable experience of watching a solar eclipse while I was in Montréal.
+            </p>
+
+            <div class="story-extra" id="story-eastern-canada-us-2024" hidden>
+              <p>
+                Living in Montréal gave me the opportunity to get to know the city beyond a short visit.
+                I also made trips to Ottawa and New York City, adding new places and experiences to
+                an already memorable chapter.
+              </p>
+              <p>
+                One of the biggest highlights was seeing the solar eclipse in Montréal. It's not
+                something you get to experience every day, and it made my time there even more special.
+              </p>
+            </div>
+
+            <button class="story-toggle" type="button" aria-expanded="false" aria-controls="story-eastern-canada-us-2024">
+              Read more ↓
+            </button>
+          </article>
+        </section>
+
+        <!-- CLOSING -->
+        <div class="travel-end">
+          <h2>More stories <em>to come.</em></h2>
+          <p>There are always more places to visit, people to see, and memories to make.</p>
+          <a class="btn btn-outline" href="../index.html#travel">Back to About Me ↗</a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- INTERACTIVE PHOTO BOOK -->
+  <dialog id="photobook-dialog" class="photobook-dialog" aria-labelledby="photobook-title">
+    <div class="book-dialog-inner">
+
+      <div class="book-toolbar">
+        <div>
+          <span class="eyebrow">TRAVEL PHOTO BOOK</span>
+          <h2 id="photobook-title">Travel memories</h2>
+        </div>
+        <button class="book-close" type="button" aria-label="Close photo book">×</button>
+      </div>
+
+      <div class="book-spread" id="book-spread" aria-live="polite">
+        <figure class="book-page">
+          <img id="book-image-left" alt="">
+          <figcaption id="book-caption-left"></figcaption>
+        </figure>
+        <figure class="book-page">
+          <img id="book-image-right" alt="">
+          <figcaption id="book-caption-right"></figcaption>
+        </figure>
+      </div>
+
+      <div class="book-controls">
+        <button id="book-prev" type="button">← Previous</button>
+        <span id="book-counter">1 / 15</span>
+        <button id="book-next" type="button">Next →</button>
+      </div>
+
+      <p class="book-hint">
+        Use the arrows or your keyboard to flip through the photos. Press Esc to close.
+      </p>
+
+    </div>
+  </dialog>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>© Rowan Salverda 2026</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>

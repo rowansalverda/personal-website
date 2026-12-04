@@ -1,0 +1,810 @@
+/* =========================================
+   ACTUEL — TUTORING & TRANSLATION
+   File: css-files/actuel.css
+   ========================================= */
+
+
+/* =========================================
+   1. ACTUEL COLOURS
+   ========================================= */
+
+.theme-actuel {
+  --accent: #b69a50;
+  --accent-light: #f5eed7;
+
+  --actuel-gold: #b69a50;
+  --actuel-dark-gold: #806a36;
+  --actuel-pale: #f8f3e6;
+  --actuel-cream: #faf7f2;
+  --actuel-border: #e9dfc6;
+}
+
+
+/* =========================================
+   2. HERO SECTION
+   ========================================= */
+
+.actuel-hero {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+
+  align-items: center;
+  gap: clamp(40px, 6vw, 90px);
+
+  padding-top: 100px;
+  padding-bottom: 105px;
+}
+
+.actuel-hero-copy {
+  max-width: 650px;
+}
+
+.actuel-hero h1 {
+  font-size: clamp(3.2rem, 6vw, 5.4rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.05em;
+
+  margin: 0 0 25px;
+}
+
+.actuel-hero h1 em {
+  color: var(--actuel-gold);
+}
+
+.actuel-lead {
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 600;
+  color: var(--ink);
+
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.actuel-hero-copy > p:not(.actuel-lead) {
+  max-width: 560px;
+  line-height: 1.9;
+}
+
+.actuel-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+
+  margin-top: 35px;
+}
+
+
+/* =========================================
+   3. ACTUEL LOGO
+   ========================================= */
+
+.actuel-hero-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 350px;
+
+  padding: 30px;
+
+  background: transparent;
+
+  border: 4px solid var(--actuel-gold);
+  border-radius: 38px;
+
+  position: relative;
+  overflow: hidden;
+}
+
+.actuel-hero-logo img {
+  display: block;
+
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+
+  object-fit: contain;
+}
+
+
+/* =========================================
+   4. MEANING BEHIND THE NAME
+   ========================================= */
+
+.actuel-meaning {
+  background: var(--actuel-pale);
+  padding: 95px 0;
+}
+
+.actuel-meaning-inner {
+  max-width: 900px;
+  text-align: center;
+}
+
+.actuel-meaning h2 {
+  font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+
+  margin: 0 auto 45px;
+}
+
+.actuel-meaning h2 em {
+  color: var(--actuel-gold);
+}
+
+
+/* =========================================
+   5. WORD COMPARISON
+   ========================================= */
+
+.actuel-word-comparison {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+
+  align-items: center;
+  gap: 25px;
+
+  margin: 0 auto 45px;
+}
+
+.actuel-word {
+  background: white;
+  border: 1px solid var(--actuel-border);
+  border-radius: 20px;
+
+  padding: 30px 20px;
+}
+
+.actuel-language {
+  display: block;
+
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+
+  color: var(--actuel-dark-gold);
+}
+
+.actuel-word h3 {
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  font-weight: 700;
+
+  color: var(--actuel-gold);
+  margin: 12px 0;
+}
+
+.actuel-word p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.actuel-word-divider {
+  font-family: var(--heading-font);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--actuel-gold);
+}
+
+
+/* =========================================
+   6. MEANING DESCRIPTION
+   ========================================= */
+
+.actuel-meaning-description {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.actuel-meaning-description p {
+  font-size: 1rem;
+  line-height: 1.95;
+  margin-bottom: 20px;
+}
+
+.actuel-meaning-description strong {
+  color: var(--ink);
+}
+
+.actuel-meaning-description em {
+  color: var(--actuel-dark-gold);
+}
+
+
+/* =========================================
+   7. GENERAL SECTION HEADINGS
+   ========================================= */
+
+.actuel-section-heading {
+  max-width: 750px;
+  margin-bottom: 50px;
+}
+
+.actuel-section-heading h2 {
+  font-size: clamp(2.3rem, 4.5vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+
+  margin: 0 0 22px;
+}
+
+.actuel-section-heading h2 em {
+  color: var(--actuel-gold);
+}
+
+.actuel-section-heading > p {
+  max-width: 680px;
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   8. TUTORING SECTION
+   ========================================= */
+
+.actuel-tutoring {
+  background: var(--white);
+}
+
+.actuel-language-card {
+  padding: clamp(28px, 4vw, 50px);
+
+  border: 1px solid var(--actuel-border);
+  border-radius: 24px;
+
+  background: var(--actuel-cream);
+
+  margin-bottom: 24px;
+}
+
+.actuel-language-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  margin-bottom: 28px;
+}
+
+.actuel-language-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 75px;
+  width: 75px;
+  height: 75px;
+
+  background: var(--accent-light);
+  color: var(--actuel-dark-gold);
+
+  border-radius: 18px;
+
+  font-family: var(--heading-font);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.actuel-language-header .eyebrow {
+  margin-bottom: 7px;
+}
+
+.actuel-language-header h3 {
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  font-weight: 700;
+
+  margin: 0;
+}
+
+.actuel-language-content {
+  max-width: 900px;
+}
+
+.actuel-language-content p {
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.actuel-language-content strong {
+  color: var(--ink);
+}
+
+
+/* =========================================
+   9. TUTORING FOCUS TAGS
+   ========================================= */
+
+.actuel-focus-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  margin-top: 28px;
+}
+
+.actuel-focus-tags span {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 9px 15px;
+
+  background: var(--accent-light);
+  color: var(--actuel-dark-gold);
+
+  border-radius: 100px;
+
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   10. BOOKING & RATES
+   ========================================= */
+
+.actuel-booking {
+  background: var(--actuel-pale);
+  padding: 95px 0;
+}
+
+.actuel-booking-inner .actuel-section-heading {
+  margin-bottom: 40px;
+}
+
+.actuel-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 20px;
+}
+
+.actuel-info-card {
+  background: white;
+  border: 1px solid var(--actuel-border);
+  border-radius: 20px;
+
+  padding: 30px;
+}
+
+.actuel-info-number {
+  display: inline-block;
+
+  font-family: var(--heading-font);
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  color: var(--actuel-gold);
+  margin-bottom: 22px;
+}
+
+.actuel-info-card h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+
+  margin-bottom: 15px;
+}
+
+.actuel-info-card p {
+  font-size: 0.91rem;
+  line-height: 1.85;
+
+  margin-bottom: 15px;
+}
+
+.actuel-info-card p:last-child {
+  margin-bottom: 0;
+}
+
+.actuel-booking-action {
+  text-align: center;
+  margin-top: 35px;
+}
+
+
+/* =========================================
+   11. TRANSLATION SECTION
+   ========================================= */
+
+.actuel-translation {
+  background: var(--white);
+}
+
+.actuel-translation-inner {
+  max-width: 850px;
+}
+
+.actuel-translation h2 {
+  font-size: clamp(2.3rem, 4.5vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+
+  margin: 0 0 25px;
+}
+
+.actuel-translation h2 em {
+  color: var(--actuel-gold);
+}
+
+.actuel-translation-inner > p {
+  font-size: 1rem;
+  line-height: 1.95;
+
+  margin-bottom: 20px;
+}
+
+.actuel-translation-inner > .actuel-translation-lead {
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  font-weight: 600;
+  color: var(--ink);
+
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+
+/* =========================================
+   12. TRANSLATION QUOTE
+   ========================================= */
+
+.actuel-translation-quote {
+  margin: 40px 0;
+
+  padding: 30px 35px;
+
+  background: var(--actuel-pale);
+  border-left: 4px solid var(--actuel-gold);
+
+  border-radius: 0 16px 16px 0;
+}
+
+.actuel-translation-quote > span {
+  display: block;
+
+  font-family: Georgia, serif;
+  font-size: 4rem;
+  line-height: 0.8;
+
+  color: var(--actuel-gold);
+  margin-bottom: 12px;
+}
+
+.actuel-translation-quote p {
+  font-family: var(--heading-font);
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-weight: 500;
+  line-height: 1.65;
+
+  color: var(--ink);
+  margin: 0;
+}
+
+
+/* =========================================
+   13. TRANSLATION ENQUIRIES
+   ========================================= */
+
+.actuel-translation-services {
+  margin-top: 55px;
+
+  padding-top: 35px;
+  border-top: 1px solid var(--actuel-border);
+}
+
+.actuel-translation-services h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+
+  margin-bottom: 20px;
+}
+
+.actuel-translation-services p {
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.actuel-translation-services .btn {
+  margin-top: 15px;
+}
+
+
+/* =========================================
+   14. CONTACT SECTION
+   ========================================= */
+
+.actuel-contact {
+  background: var(--actuel-pale);
+  text-align: center;
+}
+
+.actuel-contact-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  max-width: 750px;
+}
+
+.actuel-contact h2 {
+  font-size: clamp(2.3rem, 4.5vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+
+  margin: 0 0 22px;
+}
+
+.actuel-contact h2 em {
+  color: var(--actuel-gold);
+}
+
+.actuel-contact p {
+  max-width: 600px;
+  line-height: 1.9;
+
+  margin-bottom: 25px;
+}
+
+.actuel-email {
+  display: block;
+
+  font-size: clamp(1rem, 2.5vw, 1.35rem);
+  font-weight: 700;
+
+  color: var(--actuel-dark-gold);
+
+  overflow-wrap: anywhere;
+
+  margin-bottom: 30px;
+}
+
+.actuel-email:hover {
+  color: var(--ink);
+}
+
+
+/* =========================================
+   15. BUTTONS
+   ========================================= */
+
+.theme-actuel .btn-primary {
+  background: var(--actuel-gold);
+  color: white;
+}
+
+.theme-actuel .btn-primary:hover {
+  background: var(--actuel-dark-gold);
+  color: white;
+}
+
+.theme-actuel .btn-outline {
+  border-color: var(--actuel-gold);
+  color: var(--actuel-dark-gold);
+}
+
+.theme-actuel .btn-outline:hover {
+  background: var(--actuel-gold);
+  color: white;
+}
+
+
+/* =========================================
+   16. TABLET RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 1000px) {
+
+  .actuel-hero {
+    gap: 40px;
+  }
+
+  .actuel-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .actuel-info-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+}
+
+
+/* =========================================
+   17. MOBILE RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 850px) {
+
+  .actuel-hero {
+    grid-template-columns: 1fr;
+
+    padding-top: 70px;
+    padding-bottom: 75px;
+
+    gap: 35px;
+  }
+
+  .actuel-hero-copy {
+    max-width: 100%;
+  }
+
+  .actuel-hero-logo {
+    min-height: auto;
+    padding: 10px;
+  }
+
+  .actuel-hero-logo img {
+    max-width: 350px;
+  }
+
+  .actuel-meaning {
+    padding: 75px 0;
+  }
+
+  .actuel-booking {
+    padding: 75px 0;
+  }
+
+}
+
+
+/* =========================================
+   18. SMALL MOBILE SCREENS
+   ========================================= */
+
+@media (max-width: 650px) {
+
+  .actuel-hero {
+    padding-top: 50px;
+    padding-bottom: 55px;
+  }
+
+  .actuel-hero h1 {
+    font-size: clamp(2.7rem, 10vw, 4rem);
+  }
+
+  .actuel-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actuel-hero-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .actuel-hero-logo {
+    border-radius: 25px;
+  }
+
+  .actuel-meaning {
+    padding: 65px 0;
+  }
+
+  .actuel-meaning h2 {
+    margin-bottom: 30px;
+  }
+
+  .actuel-word-comparison {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .actuel-word-divider {
+    font-size: 1.7rem;
+  }
+
+  .actuel-word {
+    padding: 25px 20px;
+  }
+
+  .actuel-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .actuel-language-card {
+    padding: 25px 20px;
+  }
+
+  .actuel-language-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .actuel-language-icon {
+    flex-basis: 58px;
+    width: 58px;
+    height: 58px;
+
+    font-size: 1.15rem;
+    border-radius: 14px;
+  }
+
+  .actuel-language-header h3 {
+    font-size: 1.6rem;
+  }
+
+  .actuel-focus-tags {
+    gap: 8px;
+  }
+
+  .actuel-focus-tags span {
+    font-size: 0.75rem;
+    padding: 8px 12px;
+  }
+
+  .actuel-booking {
+    padding: 65px 0;
+  }
+
+  .actuel-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actuel-info-card:last-child {
+    grid-column: auto;
+  }
+
+  .actuel-info-card {
+    padding: 25px;
+  }
+
+  .actuel-booking-action .btn {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .actuel-translation-quote {
+    padding: 25px;
+  }
+
+  .actuel-translation-services {
+    margin-top: 40px;
+  }
+
+  .actuel-translation-services .btn {
+    width: 100%;
+  }
+
+  .actuel-contact .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+
+}
+
+
+/* =========================================
+   19. REDUCED MOTION
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .theme-actuel *,
+  .theme-actuel *::before,
+  .theme-actuel *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}
+
+
+/* =========================================
+   END OF ACTUEL STYLESHEET
+   ========================================= */
+
+/* =========================================
+   ACTUEL SOCIAL BUTTON COLOURS
+   ========================================= */
+
+.theme-actuel .social-button {
+  background: var(--actuel-gold);
+  color: #ffffff;
+}
+
+.theme-actuel .social-button:hover,
+.theme-actuel .social-button:focus-visible {
+  background: var(--actuel-dark-gold);
+  color: #ffffff;
+}
